@@ -25,3 +25,5 @@ git config --local user.email
 ```bash
 git remote set-url origin https://srourera@github.com/srourera/github-actions-tests.git
 ```
+
+Poner el PAT la primera vez.
