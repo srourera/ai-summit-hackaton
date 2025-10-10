@@ -19,3 +19,9 @@ git config --local user.email "sergirourerallaurado@gmail.com"
 git config --local user.name
 git config --local user.email
 ```
+
+### 3. Moficiar Url Origin
+
+```bash
+git remote set-url origin https://srourera@github.com/srourera/github-actions-tests.git
+```
