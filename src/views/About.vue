@@ -41,7 +41,7 @@ const technologies = ref<Technology[]>([
     <div class="content-card">
       <h2>🎯 Project Overview</h2>
       <p class="description">
-        This is a <strong>github-actions-test</strong> project built with Vue 3
+        This is a <strong>ai-summit-hackaton</strong> project built with Vue 3
         and TypeScript. It's a Single Page Application (SPA) that demonstrates
         client-side routing with Vue Router.
       </p>

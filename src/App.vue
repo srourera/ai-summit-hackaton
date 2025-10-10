@@ -6,7 +6,7 @@ import { RouterView } from "vue-router";
   <div id="app">
     <nav class="navigation">
       <div class="nav-container">
-        <h1 class="logo">🚀 Github Actions Test</h1>
+        <h1 class="logo">🚀 AI Summit Hackaton</h1>
         <div class="nav-links">
           <router-link to="/" class="nav-link">Home</router-link>
           <router-link to="/about" class="nav-link">About</router-link>

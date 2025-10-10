@@ -1,6 +1,6 @@
-# 🚀 Github Actions Test
+# 🚀 AI Summit Hackaton
 
-A modern Vue 3 + TypeScript SPA with Vue Router for testing navigation.
+A modern Vue 3 + TypeScript SPA with Vue Router
 
 ## ✨ Features
 
@@ -35,21 +35,3 @@ npm run build
 ```bash
 npm run preview
 ```
-
-## 📄 Project Structure
-
-```
-src/
-├── router/          # Router configuration
-│   └── index.ts
-├── views/           # Page components
-│   ├── Home.vue
-│   └── About.vue
-├── App.vue          # Root component
-├── main.ts          # Application entry point
-└── style.css        # Global styles
-```
-
-## 🧪 Testing Navigation
-
-Navigate between the Home and About pages using the navigation bar. Notice how the page doesn't reload - that's SPA routing in action!

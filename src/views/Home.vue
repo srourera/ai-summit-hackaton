@@ -12,7 +12,7 @@ const increment = () => {
   <div class="home-page">
     <div class="hero">
       <h1 class="title">🏠 Home Page</h1>
-      <p class="subtitle">Welcome to the Github Actions Test App!</p>
+      <p class="subtitle">Welcome to the AI Summit Hackaton App!</p>
     </div>
 
     <div class="card">
