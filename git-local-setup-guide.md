@@ -23,7 +23,7 @@ git config --local user.email
 ### 3. Moficiar Url Origin
 
 ```bash
-git remote set-url origin https://srourera@github.com/srourera/github-actions-tests.git
+git remote set-url origin https://srourera@github.com/srourera/ai-summit-hackaton.git
 ```
 
 Poner el PAT la primera vez.
