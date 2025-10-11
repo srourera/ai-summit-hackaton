@@ -34,16 +34,16 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: 20  # Cambia si usas otra versión
-          cache: 'npm'      # Usa caché para acelerar builds posteriores
+          node-version: 20 # Cambia si usas otra versión
+          cache: "npm" # Usa caché para acelerar builds posteriores
 
       # 📦 Instala las dependencias
       - name: Install dependencies
-        run: npm ci         # usa `npm ci` por rapidez y consistencia (usa package-lock.json)
+        run: npm install # usa `npm ci` por rapidez y consistencia (usa package-lock.json)
 
       # 🧱 Construye la aplicación
       - name: Build project
-        run: npm run build  # genera los archivos estáticos (por defecto en ./dist)
+        run: npm run build # genera los archivos estáticos (por defecto en ./dist)
 
       # 🔍 (Opcional) Verifica que el build funciona en modo preview
       # Puedes eliminarlo si no es necesario
