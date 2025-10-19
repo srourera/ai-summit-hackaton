@@ -11,7 +11,7 @@ const increment = () => {
 <template>
   <div class="home-page">
     <div class="hero">
-      <h1 class="title">🏠 Home Page</h1>
+      <h1 class="title">Home Page</h1>
       <p class="subtitle">Welcome to the AI Summit Hackaton App!</p>
     </div>
 
@@ -20,23 +20,23 @@ const increment = () => {
       <div class="counter-display">
         <span class="counter-value">{{ counter }}</span>
       </div>
-      <button @click="increment" class="btn-primary">Click me! 🎯</button>
+      <button @click="increment" class="btn-primary">Click me!</button>
       <p class="hint">This is a dummy page to test SPA navigation</p>
     </div>
 
     <div class="features">
       <div class="feature-card">
-        <div class="icon">⚡</div>
+        <div class="icon"></div>
         <h3>Fast</h3>
         <p>Built with Vite and Vue 3</p>
       </div>
       <div class="feature-card">
-        <div class="icon">🔒</div>
+        <div class="icon"></div>
         <h3>Type Safe</h3>
         <p>Powered by TypeScript</p>
       </div>
       <div class="feature-card">
-        <div class="icon">🧭</div>
+        <div class="icon"></div>
         <h3>SPA Navigation</h3>
         <p>Vue Router included</p>
       </div>

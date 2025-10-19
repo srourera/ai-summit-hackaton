@@ -10,22 +10,22 @@ interface Technology {
 const technologies = ref<Technology[]>([
   {
     name: "Vue 3",
-    icon: "💚",
+    icon: "",
     description: "The Progressive JavaScript Framework",
   },
   {
     name: "TypeScript",
-    icon: "🔷",
+    icon: "",
     description: "JavaScript with syntax for types",
   },
   {
     name: "Vue Router",
-    icon: "🧭",
+    icon: "",
     description: "Official router for Vue.js",
   },
   {
     name: "Vite",
-    icon: "⚡",
+    icon: "",
     description: "Next Generation Frontend Tooling",
   },
 ]);
@@ -34,12 +34,12 @@ const technologies = ref<Technology[]>([
 <template>
   <div class="about-page">
     <div class="hero">
-      <h1 class="title">📖 About Page</h1>
+      <h1 class="title">About Page</h1>
       <p class="subtitle">Learn more about this project</p>
     </div>
 
     <div class="content-card">
-      <h2>🎯 Project Overview</h2>
+      <h2>Project Overview</h2>
       <p class="description">
         This is a <strong>ai-summit-hackaton</strong> project built with Vue 3
         and TypeScript. It's a Single Page Application (SPA) that demonstrates
@@ -47,12 +47,12 @@ const technologies = ref<Technology[]>([
       </p>
       <p class="description">
         Navigate between pages and notice how the page doesn't reload - that's
-        the magic of SPA! ✨
+        the magic of SPA!
       </p>
     </div>
 
     <div class="tech-section">
-      <h2 class="section-title">🛠️ Technologies Used</h2>
+      <h2 class="section-title">Technologies Used</h2>
       <div class="tech-grid">
         <div v-for="tech in technologies" :key="tech.name" class="tech-card">
           <div class="tech-icon">{{ tech.icon }}</div>
@@ -63,7 +63,7 @@ const technologies = ref<Technology[]>([
     </div>
 
     <div class="info-box">
-      <h3>🚀 Getting Started</h3>
+      <h3>Getting Started</h3>
       <div class="code-block">
         <code>npm install</code>
       </div>

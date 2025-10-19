@@ -1,22 +1,22 @@
-# 🚀 AI Summit Hackaton
+# AI Summit Hackaton
 
 A modern Vue 3 + TypeScript SPA with Vue Router
 
-## ✨ Features
+## Features
 
-- ⚡ Vue 3 with Composition API
-- 🔷 TypeScript support
-- 🧭 Vue Router for SPA navigation
-- ⚡ Vite for fast development
-- 🎨 Beautiful, modern UI
+- Vue 3 with Composition API
+- TypeScript support
+- Vue Router for SPA navigation
+- Vite for fast development
+- Beautiful, modern UI
 
-## 🛠️ Installation
+## Installation
 
 ```bash
 npm install
 ```
 
-## 🚀 Development
+## Development
 
 ```bash
 npm run dev
@@ -24,13 +24,13 @@ npm run dev
 
 Open your browser and navigate to `http://localhost:5173`
 
-## 🏗️ Build
+## Build
 
 ```bash
 npm run build
 ```
 
-## 📦 Preview Build
+## Preview Build
 
 ```bash
 npm run preview

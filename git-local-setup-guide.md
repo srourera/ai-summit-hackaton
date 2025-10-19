@@ -1,6 +1,6 @@
-# 🔧 Configuración de Git para Cuenta Personal.
+# Configuración de Git para Cuenta Personal.
 
-## 📋 Instrucciones para configurar tu cuenta personal de GitHub
+## Instrucciones para configurar tu cuenta personal de GitHub
 
 ### 1. Configurar usuario local para este repositorio
 
